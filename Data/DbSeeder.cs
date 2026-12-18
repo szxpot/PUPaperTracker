@@ -35,6 +35,8 @@ public static class DbSeeder
             // PROTOTYPE ONLY: replace these with your group's real PUP webmails, names and student numbers.
             // (ID format: 9 digits + 2 letters + 1 digit. Webmail must end with @iskolarngbayan.pup.edu.ph, in lowercase.)
             db.Users.AddRange(
+                TestStudent("Lyn P. Omandam", "202502559MN0", "lynpomandam@iskolarngbayan.pup.edu.ph"),
+                TestStudent("Bon Gabriel Drio", "202505243MN0", "bongabrielldrio@iskolarngbayan.pup.edu.ph"),
                 TestStudent("Juan Dela Cruz", "202600001MN0", "juandelacruz@iskolarngbayan.pup.edu.ph"),
                 TestStudent("Maria Santos", "202600002MN0", "mariasantos@iskolarngbayan.pup.edu.ph"),
                 TestStudent("Jose Rizal", "202600003MN0", "joserizal@iskolarngbayan.pup.edu.ph"));
